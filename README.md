@@ -56,29 +56,7 @@ Across **290,584 unique user sessions**, the new landing page did **not** outper
 - Evaluate potential interaction terms and multicollinearity when adding new behavioral features.
 ```[cite: 23]
 
----
 
-### LinkedIn Post Write-Up
-
-> Just wrapped up a classic—and very real-world—A/B testing and logistic regression project analyzing **290,584 user sessions** to answer a simple product question: *Should we ship the new landing page?*
->
-> **The short answer: No. Keep the old page.**
->
-> Here’s a quick breakdown of what I did and what the numbers actually showed:
->
-> **1. Data Cleaning Comes First**  
-> Starting with 294,478 rows, I found 3,893 mismatched rows where the experiment group didn’t match the landing page shown, plus 1 duplicate user session. Cleaning those out left **290,584 unique users** with a balanced 50/50 split (145,274 control vs. 145,310 treatment).
->
-> **2. The Observed Numbers Were Almost Identical**  
-> • Old page (control): **12.04%** conversion rate  
-> • New page (treatment): **11.88%** conversion rate  
-> • Overall conversion rate: **11.96%**
->
-> **3. Hypothesis Testing & Regression Confirmed It**  
-> • **10,000-iteration simulation:** p-value = **0.0951** → Fail to reject the null  
-> • **Two-proportion z-test:** z = **0.0012**, p-value = **0.4995** → Fail to reject the null  
-> • **Logistic regression (baseline, country, and country × page interactions):** Neither `ab_page` (p = **0.190**) nor any geographic or interaction features crossed the 5% significance threshold.
->
 > **Big Takeaway:** A "new and shiny" redesign doesn’t always win—and knowing when *not* to ship saves engineering time, protects conversion rates, and keeps product decisions grounded in evidence.
 >
 > Built with Python (`pandas`, `numpy`, `matplotlib`, `scipy`, `statsmodels`). Next up: exploring time-based features (time of day / weekday vs. weekend) to see if behavioral patterns are hiding beneath the aggregate numbers!
